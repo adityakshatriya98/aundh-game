@@ -1,0 +1,16 @@
+Vehicle models, all under Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Changed: hidden parts removed, detail reduced, resized, some recoloured, number plates blanked on the scans.
+Suzuki Swift by CasacadeOperations: https://sketchfab.com/3d-models/218c3c0c6afd4d0eb343bd50d8868fd0
+Suzuki Swift, older by dhawalgaur17: https://sketchfab.com/3d-models/3b872d0c0a3a48bc84ddc25495b602ec
+Maruti 800 by Gouravsuthar: https://sketchfab.com/3d-models/f9cf3f22dcbb49be946974df5bd94856
+Tata Nano by BumpkinCZ: https://sketchfab.com/3d-models/b40695a12723449dbdc5976700c8f1b6
+Hindustan Ambassador by rSquare: https://sketchfab.com/3d-models/a84ef7126b2b43adb7b4b28a4d42e5fb
+Honda City RS by howtodrwcars: https://sketchfab.com/3d-models/1d5a7dc0b3674e779bf88afdd2f4fd46
+Mahindra Scorpio by Gouravsuthar: https://sketchfab.com/3d-models/72d817ff5bb5467a9a4af5b8bcec3049
+Auto-rickshaw by IanWhittaker: https://sketchfab.com/3d-models/51e82b5a013e4eb182a5ba69cef13b5a
+Bajaj Pulsar 135 by EmanuelRestrepoVelez: https://sketchfab.com/3d-models/36d04d99171e4d59b540c25d8650dbd5
+TVS Jupiter by shyam_barange: https://sketchfab.com/3d-models/ec06d06938f24660bb244712ac82f1ad
+Vespa PX by alban: https://sketchfab.com/3d-models/d8d0022e70d048b4a87f7248655f73bf
+Bugatti Chiron Sport by syyntax, https://sketchfab.com/3d-models/1d1da07ee9dd4324a3b3f1572153a3ab
+Porsche Taycan by mihailhamanovich: https://sketchfab.com/3d-models/c6004141452e4d3ab048bf0fee52666d (also: steering moved to the right, plain tyres, yellow brakes, the badge kept)
+The Wagon R (2010 shape) and the Apache RR 310 are built in code for this project: tools/vehicles/wagonr.mjs and src/rides.js.
